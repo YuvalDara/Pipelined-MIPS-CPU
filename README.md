@@ -3,7 +3,7 @@
 This project implements a **Scalar Pipelined MIPS CPU** on the **DE10-Standard FPGA board** (Cyclone V SoC) (5CSXFC6D6F31C6).  
 It was developed in **VHDL**, simulated with **ModelSim**, and synthesized using **Quartus**, with hardware verification via **SignalTap**.
 
-The CPU is based on a 5-stage pipelined MIPS architecture with **hazard detection** and **forwarding support**, running on a single clock domain.
+The CPU is based on a 5-stage pipelined MIPS architecture with **hazard detection** and **forwarding support** to handle dependencies, running on a single clock domain.
 
 ## Repository Structure
 - `VHDL/` — VHDL design files (CPU core, pipeline stages, hazard detection, forwarding unit)
